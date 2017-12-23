@@ -35,6 +35,7 @@ Run xinput-calibrator, reboot and test
 
 Follow output of the calibrate script to update 99-calibration.conf, reboot
 
+## Inverted Y Axis, this is the only method that worked to fix inverted Y touchscreen input 
 If touch input is still inverted, edit /usr/share/X11/xorg.conf.d/40-libinput.conf and reboot
 ```
 Section "InputClass"
