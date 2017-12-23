@@ -49,5 +49,9 @@ EndSection
 
 
 
-
-
+Clone this repo and run neopi
+```
+git clone https://github.com/dounix/neopi
+cd neopi
+python3 neopi.py
+```
